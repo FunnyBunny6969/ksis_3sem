@@ -20,3 +20,11 @@ if %errorlevel% neq 0 (
 ) else (
     echo Build OK: client.exe
 )
+
+
+start server.exe
+timeout /t 2 /nobreak >nul
+start client.exe
+start client.exe
+start client.exe
+

@@ -1,0 +1,47 @@
+enable
+configure terminal
+
+! Интерфейс для Подсети 1 (22 хоста)
+interface GigabitEthernet0/0
+ ip address 192.168.1.1 255.255.255.224
+ no shutdown
+ exit
+
+! Интерфейс для Подсети 2 (19 хостов)
+interface GigabitEthernet0/1
+ ip address 192.168.1.33 255.255.255.224
+ no shutdown
+ exit
+
+! Интерфейс для Подсети 3 (15 хостов)
+interface GigabitEthernet0/2
+ ip address 192.168.1.65 255.255.255.224
+ no shutdown
+ exit
+
+end
+write memory
+
+enable
+configure terminal
+! Интерфейс для Подсети 4 (6 хостов)
+interface GigabitEthernet0/0/0
+ ip address 192.168.1.97 255.255.255.240
+ no shutdown
+ exit
+
+end
+write memory
+
+
+== FTP ==
+
+enable
+configure terminal
+interface GigabitEthernet0/1/0
+ ip address 192.168.1.113 255.255.255.252
+ no shutdown
+ exit
+end
+write memory
+
